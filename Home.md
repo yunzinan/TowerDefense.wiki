@@ -1,5 +1,7 @@
 # TowerDenfense DevDoc
 
+> 写的比较意识流是因为不断的在打补丁😅
+
 ## TimeLine
 
 - 阶段一: `地图创建`, `单位创建`, `交战机制`
